@@ -75,6 +75,7 @@
 | 1798 | Max Number Of K Sum Pairs | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1798-max-number-of-k-sum-pairs/max-number-of-k-sum-pairs.py) |
 | 1833 | Find The Highest Altitude | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1833-find-the-highest-altitude/find-the-highest-altitude.py) |
 | 1894 | Merge Strings Alternately | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1894-merge-strings-alternately/merge-strings-alternately.py) |
+| 2038 | Nearest Exit From Entrance In Maze | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2038-nearest-exit-from-entrance-in-maze/nearest-exit-from-entrance-in-maze.py) |
 | 2058 | Concatenation Of Array | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2058-concatenation-of-array/concatenation-of-array.py) |
 | 2216 | Delete The Middle Node Of A Linked List | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2216-delete-the-middle-node-of-a-linked-list/delete-the-middle-node-of-a-linked-list.py) |
 | 2236 | Maximum Twin Sum Of A Linked List | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2236-maximum-twin-sum-of-a-linked-list/maximum-twin-sum-of-a-linked-list.py) |
