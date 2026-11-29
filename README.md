@@ -58,6 +58,7 @@
 | 903 | Implement Rand10 Using Rand7 | [Python](https://github.com/alitaqishah/Leetcode/blob/main/903-implement-rand10-using-rand7/implement-rand10-using-rand7.py) |
 | 904 | Leaf Similar Trees | [Python](https://github.com/alitaqishah/Leetcode/blob/main/904-leaf-similar-trees/leaf-similar-trees.py) |
 | 969 | Number Of Recent Calls | [Python](https://github.com/alitaqishah/Leetcode/blob/main/969-number-of-recent-calls/number-of-recent-calls.py) |
+| 1036 | Rotting Oranges | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1036-rotting-oranges/rotting-oranges.py) |
 | 1046 | Max Consecutive Ones Iii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1046-max-consecutive-ones-iii/max-consecutive-ones-iii.py) |
 | 1116 | Maximum Level Sum Of A Binary Tree | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1116-maximum-level-sum-of-a-binary-tree/maximum-level-sum-of-a-binary-tree.py) |
 | 1146 | Greatest Common Divisor Of Strings | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1146-greatest-common-divisor-of-strings/greatest-common-divisor-of-strings.py) |
