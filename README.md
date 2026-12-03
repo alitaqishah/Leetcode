@@ -84,4 +84,5 @@
 | 2413 | Smallest Number In Infinite Set | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2413-smallest-number-in-infinite-set/smallest-number-in-infinite-set.py) |
 | 2428 | Equal Row And Column Pairs | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2428-equal-row-and-column-pairs/equal-row-and-column-pairs.py) |
 | 2470 | Removing Stars From A String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2470-removing-stars-from-a-string/removing-stars-from-a-string.py) |
+| 2553 | Total Cost To Hire K Workers | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2553-total-cost-to-hire-k-workers/total-cost-to-hire-k-workers.py) |
 | 2636 | Maximum Subsequence Score | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2636-maximum-subsequence-score/maximum-subsequence-score.py) |
