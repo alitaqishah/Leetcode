@@ -40,6 +40,7 @@
 | 328 | Odd Even Linked List | [Python](https://github.com/alitaqishah/Leetcode/blob/main/328-odd-even-linked-list/odd-even-linked-list.py) |
 | 334 | Increasing Triplet Subsequence | [Python](https://github.com/alitaqishah/Leetcode/blob/main/334-increasing-triplet-subsequence/increasing-triplet-subsequence.py) |
 | 345 | Reverse Vowels Of A String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/345-reverse-vowels-of-a-string/reverse-vowels-of-a-string.py) |
+| 374 | Guess Number Higher Or Lower | [Python](https://github.com/alitaqishah/Leetcode/blob/main/374-guess-number-higher-or-lower/guess-number-higher-or-lower.py) |
 | 380 | Insert Delete Getrandom O1 | [Python](https://github.com/alitaqishah/Leetcode/blob/main/380-insert-delete-getrandom-o1/insert-delete-getrandom-o1.py) |
 | 392 | Is Subsequence | [Python](https://github.com/alitaqishah/Leetcode/blob/main/392-is-subsequence/is-subsequence.py) |
 | 394 | Decode String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/394-decode-string/decode-string.py) |
