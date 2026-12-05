@@ -82,6 +82,7 @@
 | 2058 | Concatenation Of Array | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2058-concatenation-of-array/concatenation-of-array.py) |
 | 2216 | Delete The Middle Node Of A Linked List | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2216-delete-the-middle-node-of-a-linked-list/delete-the-middle-node-of-a-linked-list.py) |
 | 2236 | Maximum Twin Sum Of A Linked List | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2236-maximum-twin-sum-of-a-linked-list/maximum-twin-sum-of-a-linked-list.py) |
+| 2392 | Successful Pairs Of Spells And Potions | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2392-successful-pairs-of-spells-and-potions/successful-pairs-of-spells-and-potions.py) |
 | 2413 | Smallest Number In Infinite Set | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2413-smallest-number-in-infinite-set/smallest-number-in-infinite-set.py) |
 | 2428 | Equal Row And Column Pairs | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2428-equal-row-and-column-pairs/equal-row-and-column-pairs.py) |
 | 2470 | Removing Stars From A String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/2470-removing-stars-from-a-string/removing-stars-from-a-string.py) |
