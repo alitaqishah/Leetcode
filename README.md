@@ -60,6 +60,7 @@
 | 871 | Keys And Rooms | [Python](https://github.com/alitaqishah/Leetcode/blob/main/871-keys-and-rooms/keys-and-rooms.py) |
 | 903 | Implement Rand10 Using Rand7 | [Python](https://github.com/alitaqishah/Leetcode/blob/main/903-implement-rand10-using-rand7/implement-rand10-using-rand7.py) |
 | 904 | Leaf Similar Trees | [Python](https://github.com/alitaqishah/Leetcode/blob/main/904-leaf-similar-trees/leaf-similar-trees.py) |
+| 907 | Koko Eating Bananas | [Python](https://github.com/alitaqishah/Leetcode/blob/main/907-koko-eating-bananas/koko-eating-bananas.py) |
 | 969 | Number Of Recent Calls | [Python](https://github.com/alitaqishah/Leetcode/blob/main/969-number-of-recent-calls/number-of-recent-calls.py) |
 | 1036 | Rotting Oranges | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1036-rotting-oranges/rotting-oranges.py) |
 | 1046 | Max Consecutive Ones Iii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1046-max-consecutive-ones-iii/max-consecutive-ones-iii.py) |
