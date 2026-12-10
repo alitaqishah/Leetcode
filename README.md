@@ -68,6 +68,7 @@
 | 1046 | Max Consecutive Ones Iii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1046-max-consecutive-ones-iii/max-consecutive-ones-iii.py) |
 | 1116 | Maximum Level Sum Of A Binary Tree | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1116-maximum-level-sum-of-a-binary-tree/maximum-level-sum-of-a-binary-tree.py) |
 | 1146 | Greatest Common Divisor Of Strings | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1146-greatest-common-divisor-of-strings/greatest-common-divisor-of-strings.py) |
+| 1236 | N Th Tribonacci Number | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1236-n-th-tribonacci-number/n-th-tribonacci-number.py) |
 | 1319 | Unique Number Of Occurrences | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1319-unique-number-of-occurrences/unique-number-of-occurrences.py) |
 | 1362 | Airplane Seat Assignment Probability | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1362-airplane-seat-assignment-probability/airplane-seat-assignment-probability.py) |
 | 1392 | Find The Difference Of Two Arrays | [Python](https://github.com/alitaqishah/Leetcode/blob/main/1392-find-the-difference-of-two-arrays/find-the-difference-of-two-arrays.py) |
