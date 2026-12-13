@@ -59,6 +59,7 @@
 | 724 | Find Pivot Index | [Python](https://github.com/alitaqishah/Leetcode/blob/main/724-find-pivot-index/find-pivot-index.py) |
 | 747 | Min Cost Climbing Stairs | [Python](https://github.com/alitaqishah/Leetcode/blob/main/747-min-cost-climbing-stairs/min-cost-climbing-stairs.py) |
 | 783 | Search In A Binary Search Tree | [Python](https://github.com/alitaqishah/Leetcode/blob/main/783-search-in-a-binary-search-tree/search-in-a-binary-search-tree.py) |
+| 806 | Domino And Tromino Tiling | [Python](https://github.com/alitaqishah/Leetcode/blob/main/806-domino-and-tromino-tiling/domino-and-tromino-tiling.py) |
 | 826 | Soup Servings | [Python](https://github.com/alitaqishah/Leetcode/blob/main/826-soup-servings/soup-servings.py) |
 | 867 | New 21 Game | [Python](https://github.com/alitaqishah/Leetcode/blob/main/867-new-21-game/new-21-game.py) |
 | 871 | Keys And Rooms | [Python](https://github.com/alitaqishah/Leetcode/blob/main/871-keys-and-rooms/keys-and-rooms.py) |
