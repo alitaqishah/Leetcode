@@ -22,6 +22,7 @@
 | 62 | Unique Paths | [Python](https://github.com/alitaqishah/Leetcode/blob/main/62-unique-paths/unique-paths.py) |
 | 66 | Plus One | [Python](https://github.com/alitaqishah/Leetcode/blob/main/66-plus-one/plus-one.py) |
 | 68 | Text Justification | [Python](https://github.com/alitaqishah/Leetcode/blob/main/68-text-justification/text-justification.py) |
+| 72 | Edit Distance | [Python](https://github.com/alitaqishah/Leetcode/blob/main/72-edit-distance/edit-distance.py) |
 | 80 | Remove Duplicates From Sorted Array Ii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/80-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.py) |
 | 88 | Merge Sorted Array | [Python](https://github.com/alitaqishah/Leetcode/blob/main/88-merge-sorted-array/merge-sorted-array.py) |
 | 104 | Maximum Depth Of Binary Tree | [Python](https://github.com/alitaqishah/Leetcode/blob/main/104-maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
