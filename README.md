@@ -31,6 +31,7 @@
 | 125 | Valid Palindrome | [Python](https://github.com/alitaqishah/Leetcode/blob/main/125-valid-palindrome/valid-palindrome.py) |
 | 134 | Gas Station | [Python](https://github.com/alitaqishah/Leetcode/blob/main/134-gas-station/gas-station.py) |
 | 135 | Candy | [Python](https://github.com/alitaqishah/Leetcode/blob/main/135-candy/candy.py) |
+| 136 | Single Number | [Python](https://github.com/alitaqishah/Leetcode/blob/main/136-single-number/single-number.py) |
 | 151 | Reverse Words In A String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/151-reverse-words-in-a-string/reverse-words-in-a-string.py) |
 | 162 | Find Peak Element | [Python](https://github.com/alitaqishah/Leetcode/blob/main/162-find-peak-element/find-peak-element.py) |
 | 167 | Two Sum Ii Input Array Is Sorted | [Python](https://github.com/alitaqishah/Leetcode/blob/main/167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py) |
