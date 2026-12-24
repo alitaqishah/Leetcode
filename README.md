@@ -57,6 +57,7 @@
 | 437 | Path Sum Iii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/437-path-sum-iii/path-sum-iii.py) |
 | 443 | String Compression | [Python](https://github.com/alitaqishah/Leetcode/blob/main/443-string-compression/string-compression.py) |
 | 450 | Delete Node In A Bst | [Python](https://github.com/alitaqishah/Leetcode/blob/main/450-delete-node-in-a-bst/delete-node-in-a-bst.py) |
+| 452 | Minimum Number Of Arrows To Burst Balloons | [Python](https://github.com/alitaqishah/Leetcode/blob/main/452-minimum-number-of-arrows-to-burst-balloons/minimum-number-of-arrows-to-burst-balloons.py) |
 | 547 | Number Of Provinces | [Python](https://github.com/alitaqishah/Leetcode/blob/main/547-number-of-provinces/number-of-provinces.py) |
 | 605 | Can Place Flowers | [Python](https://github.com/alitaqishah/Leetcode/blob/main/605-can-place-flowers/can-place-flowers.py) |
 | 643 | Maximum Average Subarray I | [Python](https://github.com/alitaqishah/Leetcode/blob/main/643-maximum-average-subarray-i/maximum-average-subarray-i.py) |
