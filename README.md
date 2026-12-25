@@ -64,6 +64,7 @@
 | 649 | Dota2 Senate | [Python](https://github.com/alitaqishah/Leetcode/blob/main/649-dota2-senate/dota2-senate.py) |
 | 714 | Best Time To Buy And Sell Stock With Transaction Fee | [Python](https://github.com/alitaqishah/Leetcode/blob/main/714-best-time-to-buy-and-sell-stock-with-transaction-fee/best-time-to-buy-and-sell-stock-with-transaction-fee.py) |
 | 724 | Find Pivot Index | [Python](https://github.com/alitaqishah/Leetcode/blob/main/724-find-pivot-index/find-pivot-index.py) |
+| 739 | Daily Temperatures | [Python](https://github.com/alitaqishah/Leetcode/blob/main/739-daily-temperatures/daily-temperatures.py) |
 | 747 | Min Cost Climbing Stairs | [Python](https://github.com/alitaqishah/Leetcode/blob/main/747-min-cost-climbing-stairs/min-cost-climbing-stairs.py) |
 | 783 | Search In A Binary Search Tree | [Python](https://github.com/alitaqishah/Leetcode/blob/main/783-search-in-a-binary-search-tree/search-in-a-binary-search-tree.py) |
 | 806 | Domino And Tromino Tiling | [Python](https://github.com/alitaqishah/Leetcode/blob/main/806-domino-and-tromino-tiling/domino-and-tromino-tiling.py) |
