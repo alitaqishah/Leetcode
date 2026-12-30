@@ -15,6 +15,7 @@
 | 27 | Remove Element | [Python](https://github.com/alitaqishah/Leetcode/blob/main/27-remove-element/remove-element.py) |
 | 28 | Find The Index Of The First Occurrence In A String | [Python](https://github.com/alitaqishah/Leetcode/blob/main/28-find-the-index-of-the-first-occurrence-in-a-string/find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 30 | Substring With Concatenation Of All Words | [Python](https://github.com/alitaqishah/Leetcode/blob/main/30-substring-with-concatenation-of-all-words/substring-with-concatenation-of-all-words.py) |
+| 36 | Valid Sudoku | [Python](https://github.com/alitaqishah/Leetcode/blob/main/36-valid-sudoku/valid-sudoku.py) |
 | 42 | Trapping Rain Water | [Python](https://github.com/alitaqishah/Leetcode/blob/main/42-trapping-rain-water/trapping-rain-water.py) |
 | 45 | Jump Game Ii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/45-jump-game-ii/jump-game-ii.py) |
 | 48 | Rotate Image | [Python](https://github.com/alitaqishah/Leetcode/blob/main/48-rotate-image/rotate-image.py) |
