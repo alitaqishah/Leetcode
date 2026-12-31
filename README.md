@@ -19,6 +19,7 @@
 | 42 | Trapping Rain Water | [Python](https://github.com/alitaqishah/Leetcode/blob/main/42-trapping-rain-water/trapping-rain-water.py) |
 | 45 | Jump Game Ii | [Python](https://github.com/alitaqishah/Leetcode/blob/main/45-jump-game-ii/jump-game-ii.py) |
 | 48 | Rotate Image | [Python](https://github.com/alitaqishah/Leetcode/blob/main/48-rotate-image/rotate-image.py) |
+| 54 | Spiral Matrix | [Python](https://github.com/alitaqishah/Leetcode/blob/main/54-spiral-matrix/spiral-matrix.py) |
 | 55 | Jump Game | [Python](https://github.com/alitaqishah/Leetcode/blob/main/55-jump-game/jump-game.py) |
 | 58 | Length Of Last Word | [Python](https://github.com/alitaqishah/Leetcode/blob/main/58-length-of-last-word/length-of-last-word.py) |
 | 62 | Unique Paths | [Python](https://github.com/alitaqishah/Leetcode/blob/main/62-unique-paths/unique-paths.py) |
